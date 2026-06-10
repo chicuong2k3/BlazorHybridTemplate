@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.Logging;
+using BlazorBlueprint.Components;
+using Microsoft.Extensions.Logging;
 
 namespace BlazorHybridTemplate
 {
@@ -15,6 +16,7 @@ namespace BlazorHybridTemplate
                 });
 
             builder.Services.AddMauiBlazorWebView();
+            builder.Services.AddBlazorBlueprintComponents();
 
 #if DEBUG
     		builder.Services.AddBlazorWebViewDeveloperTools();

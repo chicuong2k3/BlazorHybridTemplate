@@ -67,6 +67,8 @@
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="BlazorBlueprint.Components" Version="3.11.0" />
+        <PackageReference Include="BlazorBlueprint.Icons.Lucide" Version="2.0.0" />
         <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
         <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="$(MauiVersion)" />
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
